@@ -32,10 +32,23 @@ const playlist = [
     new Song(8, "Atin Ang Walang Hanggan", "Sunkissed Lola", "Indie Pop", 400, 25)
 ];
 
-console.log(playlist);
-console.log("\n")
-console.log(playlist.length);
-console.log("\n")
-console.log(playlist[0].title);
-console.log("\n")
-console.log(playlist[playlist.length - 1].artist);
+// formatted playlist display function
+function displayPlaylist(playlist) {
+    console.log("========== MY PLAYLIST ==========\n");
+
+    for (const song of playlist) {
+        console.log(`${song.title} by ${song.artist} (${song.genre}) - ${formatDuration(song.duration)} - ${song.playCount} plays`);
+    }
+}
+
+displayPlaylist(playlist);
+console.log("\n");
+
+//converts seconds to minutes and seconds
+function formatDuration(seconds) {
+    const minutes = Math.floor(seconds / 60);
+    const remainingSeconds = seconds % 60;
+    return `${minutes}:${remainingSeconds.toString().padStart(2, "0")}`;
+}
+
+displayPlaylist(playlist);
