@@ -21,60 +21,64 @@ This directory documents my study and practical application of Git version contr
 ## Topics Covered
 
 ### Git Fundamentals
+
 - [x] Initializing repositories
 - [x] Cloning repositories
 - [x] Working directory, staging area, and repository
 - [x] Staging and committing changes
-- [ ] Viewing commit history
-- [ ] Using .gitignore
+- [x] Viewing commit history
+- [x] Using .gitignore
 
 ### Branching and Merging
-- [ ] Creating and deleting branches
-- [ ] Switching between branches
-- [ ] Merging branches
-- [ ] Resolving merge conflicts
-- [ ] Rebasing
+
+- [x] Creating and deleting branches
+- [x] Switching between branches
+- [x] Merging branches
+- [x] Resolving merge conflicts
+- [x] Rebasing
 
 ### Remote Repositories
-- [ ] Connecting local and remote repositories
-- [ ] Pushing changes
-- [ ] Pulling changes
-- [ ] Fetching changes
-- [ ] Tracking remote branches
+
+- [x] Connecting local and remote repositories
+- [x] Pushing changes
+- [x] Pulling changes
+- [x] Fetching changes
+- [x] Tracking remote branches
 
 ### Collaboration
-- [ ] Forking repositories
-- [ ] Creating pull requests
-- [ ] Reviewing code
-- [ ] Managing GitHub issues
-- [ ] Contributing to open-source projects
+
+- [x] Forking repositories
+- [x] Creating pull requests
+- [x] Reviewing code
+- [x] Managing GitHub issues
 
 ### Advanced Git
+
 - [ ] Git stash
 - [ ] Git reset
-- [ ] Git revert
+- [x] Git revert
 - [ ] Git cherry-pick
 - [ ] Git reflog
 - [ ] Git tags
 
 ## Common Commands
 
-| Command | Purpose |
-|---|---|
-| git init | Initialize a repository |
-| git clone | Clone a remote repository |
-| git status | Check repository status |
-| git add | Stage changes |
-| git commit | Record staged changes |
-| git push | Upload local commits |
-| git pull | Fetch and integrate remote changes |
-| git fetch | Retrieve remote changes |
-| git branch | Manage branches |
-| git switch | Switch branches |
-| git merge | Merge branches |
-| git log | View commit history |
-| git diff | Compare changes |
-| git stash | Temporarily store changes |
+| Command    | Purpose                            |
+| ---------- | ---------------------------------- |
+| git init   | Initialize a repository            |
+| git clone  | Clone a remote repository          |
+| git status | Check repository status            |
+| git add    | Stage changes                      |
+| git commit | Record staged changes              |
+| git push   | Upload local commits               |
+| git pull   | Fetch and integrate remote changes |
+| git fetch  | Retrieve remote changes            |
+| git branch | Manage branches                    |
+| git switch | Switch branches                    |
+| git merge  | Merge branches                     |
+| git log    | View commit history                |
+| git diff   | Compare changes                    |
+| git stash  | Temporarily store changes          |
 | git revert | Reverse a commit with a new commit |
 
 ## Practical Exercises
