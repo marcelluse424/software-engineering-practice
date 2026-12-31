@@ -35,13 +35,12 @@ const playlist = [
 // formatted playlist display function
 function displayPlaylist(playlist) {
     console.log("========== MY PLAYLIST ==========\n");
-
+    console.log(`Total songs: ${playlist.length}`);
     for (const song of playlist) {
         console.log(`${song.title} by ${song.artist} (${song.genre}) - ${formatDuration(song.duration)} - ${song.playCount} plays`);
     }
 }
 
-displayPlaylist(playlist);
 console.log("\n");
 
 //converts seconds to minutes and seconds
