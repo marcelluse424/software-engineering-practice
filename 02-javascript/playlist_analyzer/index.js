@@ -1,0 +1,41 @@
+// class representing a song in a playlist
+class Song {
+
+    // properties for the song's title, artist, and duration
+    id;
+    title;
+    artist;
+    genre;
+    duration;
+    playCount;
+
+    // constructor for creating a new Song instance
+    constructor(id, title, artist, genre, duration, playCount) {
+        this.id = id;
+        this.title = title;
+        this.artist = artist;
+        this.genre = genre;
+        this.duration = duration;
+        this.playCount = playCount;
+    }
+}
+
+// playlist array of Song instances
+const playlist = [
+    new Song(1, "Idol", "YOASOBI", "J-pop", 300, 50),
+    new Song(2, "Buttai Ni Tatte", "YOASOBI", "J-Rock", 400, 23),
+    new Song(3, "Encore", "YOASOBI", "Ballad", 500, 30),
+    new Song(4, "LOST MY MIND IN PARIS", "Faouzia", "Vintage Pop", 300, 20),
+    new Song(5, "ORNAMENT", "Faouzia", "Ballad", 400, 19),
+    new Song(6, "DON'T EVER LEAVE ME", "Faouzia", "Pop", 500, 15),
+    new Song(7, "Nakalaan", "Sunkissed Lola", "Ballad", 300, 100),
+    new Song(8, "Atin Ang Walang Hanggan", "Sunkissed Lola", "Indie Pop", 400, 25)
+];
+
+console.log(playlist);
+console.log("\n")
+console.log(playlist.length);
+console.log("\n")
+console.log(playlist[0].title);
+console.log("\n")
+console.log(playlist[playlist.length - 1].artist);
