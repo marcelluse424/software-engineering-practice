@@ -51,3 +51,39 @@ function formatDuration(seconds) {
 }
 
 displayPlaylist(playlist);
+
+// calculates the total duration of all songs in the playlist
+function getTotalDuration(playlist) {
+    return playlist.reduce((total, song) => total + song.duration, 0);
+}
+
+
+// calculates average duration of all songs in the playlist
+function getAverageDuration(playlist) {
+    return getTotalDuration(playlist) / playlist.length;
+}
+
+
+// gets total plays
+function getTotalPlays(playlist) {
+    return playlist.reduce((total, song) => total + song.playCount, 0);
+}
+
+
+// gets total listening time in seconds
+function getTotalListeningTime(playlist) {
+    return playlist.reduce((total, song) => total + (song.duration * song.playCount), 0);
+}
+
+
+// displays playlist statistics
+function displayPlaylistStats(playlist) {
+    console.log("\n========== PLAYLIST STATISTICS ==========\n");
+    console.log(`Total songs: ${playlist.length}`);
+    console.log(`Total playlist duration: ${formatDuration(getTotalDuration(playlist))}`);
+    console.log(`Average playlist duration: ${formatDuration(getAverageDuration(playlist))}`);
+    console.log(`Total playlist plays: ${getTotalPlays(playlist)}`);
+    console.log(`Total playlist listening time: ${formatDuration(getTotalListeningTime(playlist))}`);
+}
+
+displayPlaylistStats(playlist);
